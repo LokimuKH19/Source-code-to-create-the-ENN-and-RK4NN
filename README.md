@@ -7,4 +7,4 @@ RK4NN.py: The source code to generate a Runge-Kutta 4th-order neural network for
 
 Updated on 2025.3.3
 
-## Full Code is Only Available After the Co-op Project is Completed
+## Full Code is Only Available if the Party A Agrees to make it public After the Co-op Project is Completed
